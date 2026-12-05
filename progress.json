@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:36:57.361Z",
+  "generated_at": "2026-12-05T09:58:32.962Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -200,6 +200,19 @@
       "path": "math/0006-optimization-convexity-and-critical-points",
       "first_solved_at": "2026-12-04T13:36:56.438Z",
       "last_pushed_at": "2026-12-04T13:36:56.438Z"
+    },
+    "problem:79": {
+      "kind": "problem",
+      "id": "79",
+      "title": "Binomial Distribution Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/79",
+      "path": "problems/0079-binomial-distribution-probability",
+      "first_solved_at": "2026-12-05T09:58:32.271Z",
+      "last_pushed_at": "2026-12-05T09:58:32.271Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
