@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:58:32.962Z",
+  "generated_at": "2026-12-05T10:18:33.114Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -213,6 +213,19 @@
       "last_pushed_at": "2026-12-05T09:58:32.271Z",
       "language": "python",
       "lines": 17
+    },
+    "problem:80": {
+      "kind": "problem",
+      "id": "80",
+      "title": "Normal Distribution PDF Calculator",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/80",
+      "path": "problems/0080-normal-distribution-pdf-calculator",
+      "first_solved_at": "2026-12-05T10:18:32.234Z",
+      "last_pushed_at": "2026-12-05T10:18:32.234Z",
+      "language": "python",
+      "lines": 14
     }
   }
 }
