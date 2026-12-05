@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:15:11.357Z",
+  "generated_at": "2026-12-05T19:26:22.571Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -291,6 +291,19 @@
       "last_pushed_at": "2026-12-05T19:15:10.664Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:180": {
+      "kind": "problem",
+      "id": "180",
+      "title": "Conditional Probability from Joint Distribution",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/180",
+      "path": "problems/0180-conditional-probability-from-joint-distribution",
+      "first_solved_at": "2026-12-05T19:26:21.933Z",
+      "last_pushed_at": "2026-12-05T19:26:21.933Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }
