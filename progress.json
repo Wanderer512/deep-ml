@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:26:22.571Z",
+  "generated_at": "2026-12-05T19:41:24.507Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -304,6 +304,19 @@
       "last_pushed_at": "2026-12-05T19:26:21.933Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:181": {
+      "kind": "problem",
+      "id": "181",
+      "title": "Sampling Distribution of the Mean",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/181",
+      "path": "problems/0181-sampling-distribution-of-the-mean",
+      "first_solved_at": "2026-12-05T19:41:23.590Z",
+      "last_pushed_at": "2026-12-05T19:41:23.590Z",
+      "language": "python",
+      "lines": 26
     }
   }
 }
