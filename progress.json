@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:18:33.114Z",
+  "generated_at": "2026-12-05T10:27:54.924Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -226,6 +226,19 @@
       "last_pushed_at": "2026-12-05T10:18:32.234Z",
       "language": "python",
       "lines": 14
+    },
+    "problem:81": {
+      "kind": "problem",
+      "id": "81",
+      "title": "Poisson Distribution Probability Calculator",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/81",
+      "path": "problems/0081-poisson-distribution-probability-calculator",
+      "first_solved_at": "2026-12-05T10:27:54.137Z",
+      "last_pushed_at": "2026-12-05T10:27:54.137Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
