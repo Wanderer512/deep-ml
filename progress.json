@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:52:04.242Z",
+  "generated_at": "2026-12-07T11:43:48.300Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -354,6 +354,19 @@
       "path": "problems/0244-compute-total-probability-using-law-of-total-probability",
       "first_solved_at": "2026-12-07T07:52:03.415Z",
       "last_pushed_at": "2026-12-07T07:52:03.415Z",
+      "language": "python",
+      "lines": 19
+    },
+    "problem:1139": {
+      "kind": "problem",
+      "id": "1139",
+      "title": "Simulate Two-Dice Sum Distribution",
+      "difficulty": "easy",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1139",
+      "path": "problems/1139-simulate-two-dice-sum-distribution",
+      "first_solved_at": "2026-12-07T11:43:47.583Z",
+      "last_pushed_at": "2026-12-07T11:43:47.583Z",
       "language": "python",
       "lines": 19
     }
