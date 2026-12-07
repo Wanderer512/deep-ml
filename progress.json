@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:43:48.300Z",
+  "generated_at": "2026-12-07T11:50:24.295Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -369,6 +369,19 @@
       "last_pushed_at": "2026-12-07T11:43:47.583Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:247": {
+      "kind": "problem",
+      "id": "247",
+      "title": "Negative Binomial Distribution Probability",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/247",
+      "path": "problems/0247-negative-binomial-distribution-probability",
+      "first_solved_at": "2026-12-07T11:50:22.980Z",
+      "last_pushed_at": "2026-12-07T11:50:22.980Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
