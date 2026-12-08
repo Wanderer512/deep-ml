@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:32:02.134Z",
+  "generated_at": "2026-12-08T05:37:47.717Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -408,6 +408,19 @@
       "last_pushed_at": "2026-12-08T05:32:01.334Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1251": {
+      "kind": "problem",
+      "id": "1251",
+      "title": "Fair Bits from a Biased Coin (Von Neumann)",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1251",
+      "path": "problems/1251-fair-bits-from-a-biased-coin-von-neumann",
+      "first_solved_at": "2026-12-08T05:37:46.854Z",
+      "last_pushed_at": "2026-12-08T05:37:46.854Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 28 problems · 0 labs · 4 math · 0 intuition
+**33** solved · 29 problems · 0 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -34,6 +34,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Compute Covariance from Joint Probability Mass Function](https://www.deep-ml.com/problems/243) | medium | 2026-12-06 | [solution](problems/0243-compute-covariance-from-joint-probability-mass-function) |
 | [Compute Total Probability using Law of Total Probability](https://www.deep-ml.com/problems/244) | medium | 2026-12-07 | [solution](problems/0244-compute-total-probability-using-law-of-total-probability) |
 | [Conditional Probability from Joint Distribution](https://www.deep-ml.com/problems/180) | medium | 2026-12-05 | [solution](problems/0180-conditional-probability-from-joint-distribution) |
+| [Fair Bits from a Biased Coin (Von Neumann)](https://www.deep-ml.com/problems/1251) | medium | 2026-12-08 | [solution](problems/1251-fair-bits-from-a-biased-coin-von-neumann) |
 | [Inverse-Transform Sampling from a Uniform RNG](https://www.deep-ml.com/problems/1243) | medium | 2026-12-08 | [solution](problems/1243-inverse-transform-sampling-from-a-uniform-rng) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-11-01 | [solution](problems/0017-k-means-clustering) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-10-26 | [solution](problems/0316-mmlu-log-probability-scoring) |
