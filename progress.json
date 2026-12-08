@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T12:17:53.018Z",
+  "generated_at": "2026-12-08T05:32:02.134Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -395,6 +395,19 @@
       "last_pushed_at": "2026-12-07T12:17:52.360Z",
       "language": "python",
       "lines": 15
+    },
+    "problem:1243": {
+      "kind": "problem",
+      "id": "1243",
+      "title": "Inverse-Transform Sampling from a Uniform RNG",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1243",
+      "path": "problems/1243-inverse-transform-sampling-from-a-uniform-rng",
+      "first_solved_at": "2026-12-08T05:32:01.334Z",
+      "last_pushed_at": "2026-12-08T05:32:01.334Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
