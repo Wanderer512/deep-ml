@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**34** solved · 29 problems · 1 labs · 4 math · 0 intuition
+**35** solved · 30 problems · 1 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-10-26 | [solution](problems/0316-mmlu-log-probability-scoring) |
 | [Negative Binomial Distribution Probability](https://www.deep-ml.com/problems/247) | medium | 2026-12-07 | [solution](problems/0247-negative-binomial-distribution-probability) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-05 | [solution](problems/0080-normal-distribution-pdf-calculator) |
+| [Probability of a Dice Sum by Dynamic Programming](https://www.deep-ml.com/problems/1401) | medium | 2026-12-10 | [solution](problems/1401-probability-of-a-dice-sum-by-dynamic-programming) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-12-05 | [solution](problems/0132-simulate-markov-chain-transitions) |
 
 ## Labs

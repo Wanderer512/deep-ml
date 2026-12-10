@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:57:18.949Z",
+  "generated_at": "2026-12-10T18:50:23.175Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -434,6 +434,19 @@
       "last_pushed_at": "2026-12-10T16:57:17.925Z",
       "language": "python",
       "lines": 267
+    },
+    "problem:1401": {
+      "kind": "problem",
+      "id": "1401",
+      "title": "Probability of a Dice Sum by Dynamic Programming",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1401",
+      "path": "problems/1401-probability-of-a-dice-sum-by-dynamic-programming",
+      "first_solved_at": "2026-12-10T18:50:19.251Z",
+      "last_pushed_at": "2026-12-10T18:50:19.251Z",
+      "language": "python",
+      "lines": 36
     }
   }
 }
