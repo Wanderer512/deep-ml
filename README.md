@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 29 problems · 0 labs · 4 math · 0 intuition
+**34** solved · 29 problems · 1 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Negative Binomial Distribution Probability](https://www.deep-ml.com/problems/247) | medium | 2026-12-07 | [solution](problems/0247-negative-binomial-distribution-probability) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-05 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-12-05 | [solution](problems/0132-simulate-markov-chain-transitions) |
+
+## Labs
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Lowest Bits per Character](https://www.deep-ml.com/labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c) | medium | 2026-12-10 | [solution](labs/7f65cc18-cd7d-4ba9-ad67-ad2e50b8667c-lowest-bits-per-character) |
 
 ## Math
 
