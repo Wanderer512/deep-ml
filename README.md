@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 30 problems · 1 labs · 4 math · 0 intuition
+**36** solved · 31 problems · 1 labs · 4 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,6 +38,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Inverse-Transform Sampling from a Uniform RNG](https://www.deep-ml.com/problems/1243) | medium | 2026-12-08 | [solution](problems/1243-inverse-transform-sampling-from-a-uniform-rng) |
 | [K-Means Clustering](https://www.deep-ml.com/problems/17) | medium | 2026-11-01 | [solution](problems/0017-k-means-clustering) |
 | [MMLU Log-Probability Scoring](https://www.deep-ml.com/problems/316) | medium | 2026-10-26 | [solution](problems/0316-mmlu-log-probability-scoring) |
+| [Monty Hall Posterior for n Doors and Two Host Models](https://www.deep-ml.com/problems/1718) | medium | 2026-12-10 | [solution](problems/1718-monty-hall-posterior-for-n-doors-and-two-host-models) |
 | [Negative Binomial Distribution Probability](https://www.deep-ml.com/problems/247) | medium | 2026-12-07 | [solution](problems/0247-negative-binomial-distribution-probability) |
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-05 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Probability of a Dice Sum by Dynamic Programming](https://www.deep-ml.com/problems/1401) | medium | 2026-12-10 | [solution](problems/1401-probability-of-a-dice-sum-by-dynamic-programming) |

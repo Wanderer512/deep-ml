@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T18:50:23.175Z",
+  "generated_at": "2026-12-10T21:04:27.282Z",
   "items": {
     "problem:316": {
       "kind": "problem",
@@ -447,6 +447,19 @@
       "last_pushed_at": "2026-12-10T18:50:19.251Z",
       "language": "python",
       "lines": 36
+    },
+    "problem:1718": {
+      "kind": "problem",
+      "id": "1718",
+      "title": "Monty Hall Posterior for n Doors and Two Host Models",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/1718",
+      "path": "problems/1718-monty-hall-posterior-for-n-doors-and-two-host-models",
+      "first_solved_at": "2026-12-10T21:04:26.414Z",
+      "last_pushed_at": "2026-12-10T21:04:26.414Z",
+      "language": "python",
+      "lines": 31
     }
   }
 }
