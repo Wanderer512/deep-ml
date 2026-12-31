@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**41** solved · 35 problems · 1 labs · 4 math · 1 intuition
+**42** solved · 36 problems · 1 labs · 4 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -47,6 +47,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Normal Distribution PDF Calculator](https://www.deep-ml.com/problems/80) | medium | 2026-12-05 | [solution](problems/0080-normal-distribution-pdf-calculator) |
 | [Probability of a Dice Sum by Dynamic Programming](https://www.deep-ml.com/problems/1401) | medium | 2026-12-10 | [solution](problems/1401-probability-of-a-dice-sum-by-dynamic-programming) |
 | [Simulate Markov Chain Transitions](https://www.deep-ml.com/problems/132) | medium | 2026-12-05 | [solution](problems/0132-simulate-markov-chain-transitions) |
+| [Decision Tree Learning](https://www.deep-ml.com/problems/20) | hard | 2026-12-31 | [solution](problems/0020-decision-tree-learning) |
 
 ## Labs
 
